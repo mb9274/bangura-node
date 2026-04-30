@@ -1,0 +1,1 @@
+# Create your project folder mkdir my-project cd my-project # Initialize Node.js project npm init -y # Install dependencies npm install # Create main file notepad app.js # Run your project node app.js
